@@ -1,0 +1,18 @@
+{
+  "name": "logseq-obsidian-graph",
+  "version": "1.1.0",
+  "main": "index.html",
+  "title": "Obsidian-style Graph",
+  "description": "Obsidian-style global and local graph for Logseq DB graphs: smooth physics, neighbor highlighting, zoom-based labels, filters, color groups and tunable forces.",
+  "author": "biel0091",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/biel0091/logseq-obsidian-graph"
+  },
+  "logseq": {
+    "id": "logseq-obsidian-graph",
+    "title": "Obsidian-style Graph",
+    "icon": "./icon.svg"
+  }
+}

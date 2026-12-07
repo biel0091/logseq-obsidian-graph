@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Obsidian-style Graph</title>
+  <link rel="stylesheet" href="style.css?v=14" />
+</head>
+<body>
+  <div id="app">
+    <div id="graph"></div>
+
+    <div id="topbar">
+      <button id="btn-close" class="icon-btn" data-i18n-title="close" title="Close (Esc)">&#x2715;</button>
+      <div class="seg">
+        <button id="btn-global" class="seg-btn active">Global</button>
+        <button id="btn-local" class="seg-btn">Local</button>
+      </div>
+      <span id="mode-label"></span>
+      <label id="depth-wrap" class="hidden"><span data-i18n="depth">Depth</span>
+        <input id="depth" type="range" min="1" max="5" step="1" />
+        <span id="depth-val"></span>
+      </label>
+    </div>
+
+    <div id="toolbar-right">
+      <button id="btn-dock" class="icon-btn hidden" title="Dock next to the note">&#x25E8;</button>
+      <button id="btn-fit" class="icon-btn" data-i18n-title="fit" title="Fit all (F)">&#x2922;</button>
+      <button id="btn-refresh" class="icon-btn" data-i18n-title="refresh" title="Reload data (R)">&#x21bb;</button>
+      <button id="btn-panel" class="icon-btn" data-i18n-title="settings" title="Graph settings">&#x2699;</button>
+    </div>
+
+    <div id="panel"></div>
+
+    <div id="stats"></div>
+    <div id="hint" data-i18n="hint">Click: open · Shift/Ctrl+click: sidebar · Right-click: local graph · Drag to move</div>
+    <div id="msg" class="hidden"></div>
+  </div>
+
+  <script src="lib/lsplugin.user.js"></script>
+  <script src="lib/force-graph.min.js"></script>
+  <script src="main.js?v=14"></script>
+</body>
+</html>
