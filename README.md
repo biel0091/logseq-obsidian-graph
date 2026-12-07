@@ -64,7 +64,11 @@ All settings (filters, groups, display, forces) are in the ⚙ panel and are sav
 
 ## Support
 
-If this plugin is useful to you, a ⭐ on GitHub helps a lot. Bug reports and ideas are welcome in [Issues](https://github.com/biel0091/logseq-obsidian-graph/issues).
+If this plugin is useful to you, you can buy me a coffee. It keeps the project going ☕
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/bielzero091)
+
+A ⭐ on GitHub also helps a lot. Bug reports and ideas are welcome in [Issues](https://github.com/biel0091/logseq-obsidian-graph/issues).
 
 ## Credits
 
@@ -97,5 +101,7 @@ Um **grafo global e local** suave e interativo para **grafos DB do Logseq**, ins
 **Requisito:** Logseq versão **DB** (grafos de banco de dados).
 
 **Instalação:** no Logseq, **Plugins → Marketplace**, procure **"Obsidian-style Graph"** e clique em **Install**.
+
+**Apoie:** se o plugin te ajuda, você pode me pagar um café em [ko-fi.com/bielzero091](https://ko-fi.com/bielzero091) ☕
 
 **Atalhos:** `g o` grafo global · `g l` grafo local da página atual · clique abre a página · Shift/Ctrl+clique abre na barra lateral · botão direito mostra o grafo local · `F` enquadra · `R` recarrega · `/` busca · `Esc` fecha.
